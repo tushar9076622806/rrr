@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+h1{
+    text-align: center;
+    background-color: black;
+    color: rgb(68, 70, 67);
+    height: 3rem;
+    line-height: 3rem;
+    font-weight: 500;
+}
+
+.dark{
+    background-color: rgb(30, 24, 24);
+    color: rgb(239, 230, 230);
+}
+
+
+
+div{
+   margin:25px auto;
+   text-align: center;
+}
+li button{
+    margin-left: 3rem;
+}
